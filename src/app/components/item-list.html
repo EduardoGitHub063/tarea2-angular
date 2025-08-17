@@ -1,0 +1,16 @@
+<!-- Formulario del hijo -->
+<item-form (itemCreado)="agregarItem($event)"></item-form>
+
+<!-- Lista de items -->
+<ul>
+  <li *ngFor="let i of items">
+    {{i.nombre}} - {{i.descripcion}} | 👍 {{i.votosPos}} | 👎 {{i.votosNeg}}
+    <button (click)="upvote(i)">👍</button>
+    <button (click)="downvote(i)">👎</button>
+    <button (click)="borrar(i)">❌</button>
+  </li>
+</ul>
+
+
+
+
